@@ -13,3 +13,7 @@ SC-NC-ANALYSIS — repository foundation
 ## [Unreleased]
 
 Repository foundation and validation tooling are being prepared. There is no released package, analysis package, statistics runner, model fitter, registered record format or hosted service.
+
+### Changed
+
+- The open Dependabot updates are adopted: the development lock moves mkdocs-material to 9.8.2, pre-commit to 4.7.0, reuse to 6.3.0, ruff to 0.17.6, virtualenv to 21.14.13 and zizmor to 1.32.0; the workflows pin astral-sh/setup-uv at v10.4.0 and github/codeql-action at v4.39.5. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
