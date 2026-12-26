@@ -13,6 +13,7 @@ SC-NC-ANALYSIS — repository foundation
 ## Current foundation
 
 **Being qualified:**
+
 - repository identity and legal texts;
 - architecture and governance;
 - native documentation;
@@ -27,12 +28,14 @@ SC-NC-ANALYSIS — repository foundation
 3. **Pre-declared statistics:** every summary names its method and sample before it is computed, and states its uncertainty.
 
 **Enrolled with every implementation change:**
+
 - strict native typing and linting;
 - native documentation;
 - meaningful statement and branch coverage;
 - affected boundary tests and benchmarks.
 
 **Requires its own evidence and explicit approval:**
+
 - public activation and release;
 - any claim beyond the records this repository qualifies.
 

@@ -31,6 +31,7 @@ SC-NC Analysis is part of the **SC Neuromorphic Computing Systems** group (SC-NE
 </p>
 
 **What does not exist yet:**
+
 - any code moved from SC-NeuroCore;
 - a registered runtime record schema;
 - an installed analysis package, statistics runner or model fitter.
@@ -55,12 +56,14 @@ SC-NC Analysis is part of the **SC Neuromorphic Computing Systems** group (SC-NE
 **Code planned to move here from SC-NeuroCore,** package by package, when SC-NeuroCore's split import gate allows it: `analysis`, `autofit`, `fitting`, `spike_train_statistics`, `stochastic_doctor`, `explain`, `explainability`, `debug` and `topology`.
 
 **Explicit non-claims and operating boundaries:**
+
 - It contains no simulator and no trainer; it analyses runs and recordings.
 - A statistic states its method, sample and uncertainty; it is not a finding beyond them.
 
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -81,6 +84,7 @@ Every future record will carry its source and environment digests, its numeric f
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service or released package;
 - a performed simulation, hardware measurement or benchmark result.
 
@@ -114,6 +118,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine
