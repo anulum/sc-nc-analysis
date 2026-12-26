@@ -2,10 +2,10 @@
   "format": "sc-nc-analysis.development-dependency-provenance.v1",
   "graph_validation": {
     "all_active_constraints_satisfied": true,
-    "direct_count": 30,
-    "installed_count": 110,
-    "method": "Own current installed METADATA: independent packaging requirement/marker evaluation, fixed-point active-extra closure and all edge/version checks from the 30 direct inputs.",
-    "reachable_count": 110
+    "direct_count": 31,
+    "installed_count": 111,
+    "method": "Own current installed METADATA: independent packaging requirement/marker evaluation, fixed-point active-extra closure and all edge/version checks from the 31 direct inputs.",
+    "reachable_count": 111
   },
   "packages": [
     {
@@ -3469,6 +3469,54 @@
     {
       "active_dependencies": [
         {
+          "requirement": "click",
+          "selected_name": "click",
+          "selected_version": "8.5.1"
+        },
+        {
+          "requirement": "jinja2",
+          "selected_name": "jinja2",
+          "selected_version": "3.1.6"
+        }
+      ],
+      "active_extras": [],
+      "installed_metadata_path": "towncrier-26.9.0.dist-info/METADATA",
+      "installed_metadata_sha256": "f72327ddd7aed32bd516a82936e48598c8b5405c398ba640120dd269d2096c7e",
+      "licence_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "licence_expression": "MIT",
+      "licence_label": null,
+      "name": "towncrier",
+      "purpose": "Required by the selected active development graph.",
+      "requires_dist": [
+        "click",
+        "importlib-metadata>=4.6; python_version < '3.10'",
+        "importlib-resources>=5; python_version < '3.10'",
+        "jinja2",
+        "tomli; python_version < '3.11'",
+        "codespell>=2.4; extra == 'dev'",
+        "furo>=2024.05.06; extra == 'dev'",
+        "nox; extra == 'dev'",
+        "packaging; extra == 'dev'",
+        "sphinx>=5; extra == 'dev'",
+        "twisted; extra == 'dev'"
+      ],
+      "requires_python": ">=3.9",
+      "role": "direct",
+      "source_artifact": {
+        "bytes": 67030,
+        "filename": "towncrier-26.9.0-py3-none-any.whl",
+        "kind": "bdist_wheel",
+        "sha256": "ae4d223e6aadaff98d29b7f09e58d9c9ccf4cd3b455a2d2e0486d432cd8bf660",
+        "url": "https://files.pythonhosted.org/packages/82/88/f9340b545dafa64de053798e760515a2736fbb60092cf9aa6b146ccf3ede/towncrier-26.9.0-py3-none-any.whl"
+      },
+      "source_metadata_observation_sha256": "20e688a6205b29a19a6de1a3c7f2b404aceb78045a0eac6d359259b82da6b935",
+      "version": "26.9.0"
+    },
+    {
+      "active_dependencies": [
+        {
           "requirement": "referencing",
           "selected_name": "referencing",
           "selected_version": "0.37.0"
@@ -3915,20 +3963,20 @@
       ".github/dependabot.yml": "a2fa18bbb3e65ad309e8c2fb32dee61eb5231ffb09dad33527c4565dbf9481c0",
       ".github/workflows/ci.yml": "cc506b934b7bd51e38fb64056acf59a7ba1e7dcdf95f5620092f2684a1449dc0",
       ".github/workflows/codeql.yml": "8672bce586e0ef4f48b45e0494ca84bf66a5f56405613c4340e8df0aa0c3aa36",
-      ".github/workflows/docs.yml": "d82d85da7129f970aac2f357a79df029613dfe13f09bd21dcc0273efa70f6e59",
+      ".github/workflows/docs.yml": "633391552c2d7184b606825fc896f8208821158858797077c5c386af4ab3bedb",
       ".github/workflows/pre-commit.yml": "a127c083137664794d513292afcc48a77463bf7092b25242314498771ff935ed",
       ".github/workflows/sbom.yml": "8d2bb766577c0cd0dbcbade9d0476862c863c703f94b6284e64863911fb6c6ca",
       ".github/workflows/scorecard.yml": "120d67463376f344608d195c6db948666522f0ca5b610517378c266696177bef",
       ".github/workflows/security-audit.yml": "9b4a7588878d88294d0302b8ac87e33e6b6d20d7acc2c6b248d9d1bec3442004",
-      ".pre-commit-config.yaml": "c1cbdc75d402eb07194908687c28b00750b52f4befa7d399444b7d1f539c155d",
-      "Makefile": "d70dfd967a054c72cad642600a61668ac57b71d93d95bfe6f70e9d28d10ff021",
+      ".pre-commit-config.yaml": "8036d60b510ffd730bd23b45f0c272c900abfeebc58bdeebeeeffcfc4b0ef7a3",
+      "Makefile": "55ed246ba2084998e723b1f856751de7ab8cf804377f034fb59c371603e0f32b",
       "native-tool-provenance.json": "29d86dda81bf0b57b25700750a0733dea2383552a7546572a9c1cfc67143f025",
-      "pyproject.toml": "1fd01ccf7cbb505e0a9113a99d8211d6b50ca158b3a9713eb1009f31f8e72c2e",
-      "requirements-dev.in": "b6c15c646ff4c122ce96a4c076e8d0923e915a1b2424b1e1cbfc2dc3a67a3603",
-      "requirements-dev.txt": "32d5ebaad3b7867df244ab9038ef94de4bf9bf04a8128f3360e8b47758b75cbc",
+      "pyproject.toml": "49cacdf43be0db4e86c0b44084e045dcc392e51f3e3dd3e01ebf9872e49dce30",
+      "requirements-dev.in": "e6b888f547d40cb07ca7c7bb9da5373c6e4c98d29b8e0e63f62afefb758f3165",
+      "requirements-dev.txt": "228baa13c6f0eacbee4c388dc12009c433e1c29f21ebda02807956a85d78e7a2",
       "requirements-rejection.in": "02198c6a0732b8d92e316d33a9f781b411b5dcd10165a78a3cadd7b626a659a3",
       "requirements-rejection.txt": "1a3bbda95ff6ba90cef808222af99fc1a56caa159ed5eb421cfd973353eca8f5",
-      "workflow-provenance.json": "87b345a1aad8cb8841b582f6a84a40ab751de69182a3700dd6a8c3db931b6cba"
+      "workflow-provenance.json": "bdb9ad064ebd522a1377cc7d1528efd4a09530f3d5b66c15f8b6ead2e2f9a87f"
     },
     "installed_metadata_sha256": {
       "mkdocs-1.6.1.dist-info/METADATA": "fc27725a75617c8fa3a63108f1086ec2149071d6f8edf790a30b586f7700b34e",
@@ -4040,7 +4088,8 @@
       "taplo-0.9.3.dist-info/METADATA": "c9b24626dab9e640b4139466db2314e2c57cccd488cc782de0b94eba47ad61c0",
       "typos-1.53.0.dist-info/METADATA": "59bb507b2071bc2882ebc4ffcd51963831348fed2f8968835b8395e4a4f37eef",
       "yamllint-1.38.0.dist-info/METADATA": "f13f5614251abcf75c30beb59c5104ae137b50acc026f8e59ccbd3550ace7a9e",
-      "shellcheck_py-0.12.0.1.dist-info/METADATA": "119df9202a04b5ec37d48ec7f99b9ca72b99b959d949f29af33a001a6d0c3f03"
+      "shellcheck_py-0.12.0.1.dist-info/METADATA": "119df9202a04b5ec37d48ec7f99b9ca72b99b959d949f29af33a001a6d0c3f03",
+      "towncrier-26.9.0.dist-info/METADATA": "f72327ddd7aed32bd516a82936e48598c8b5405c398ba640120dd269d2096c7e"
     }
   },
   "source_observation": "Official source-artifact identities retained from the selected graph; every artifact hash occurs in the actual development lock."

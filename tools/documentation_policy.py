@@ -17,9 +17,11 @@ from dataclasses import dataclass
 from pathlib import Path
 
 MAX_BYTES = 2_097_152
+#: Path of the published documentation on its host, as site_url in mkdocs.yml gives it.
+SITE_PATH = "/sc-nc-analysis/"
 SELECTED_INPUTS = {
-    "mkdocs.yml": "5198b23fda8ae4a2dbc4b8c83dc1c97aef43b61686a4965b896b4f55ba03dd74",
-    "tools/documentation_hooks.py": "c8483a464e137698df637cb798f754bba1a3d3eb4015e7cf16be6ba30c4e3590",
+    "mkdocs.yml": "952eb891292c44b394fc42cf1c5bd1e6585049041e9936d2595f5a3876325bc1",
+    "tools/documentation_hooks.py": "2ce140ee671eb76a4781f9cae95cec55e30db5346ff5e3ab3d65df0b5261db2e",
     "CITATION.cff": "d624468682395d35340ef5c5ae192d9764b779c4fbb32c09e6769895dc387d8d",
     ".zenodo.json": "a36d92e4e39c5e1dde05da0a868be5c4e2a16b28cd7d4a86ec37c8b968d3c78a",
 }
@@ -63,6 +65,8 @@ API_MODULES = frozenset(
         "workflow_rules",
         "workflow_yaml",
         "check_documentation",
+        "check_accessibility",
+        "command_runner",
         "documentation_html",
         "documentation_policy",
         "documentation_hooks",
