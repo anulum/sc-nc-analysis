@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Commercial license available
-# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
-# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# © Concepts 1996–2027 Miroslav Šotek. All rights reserved.
+# © Code 2020–2027 Miroslav Šotek. All rights reserved.
 # ORCID: 0009-0009-3560-0851
 # Contact: www.anulum.li | protoscience@anulum.li
 # SC-NC-ANALYSIS — local repository metadata validation
@@ -22,7 +22,7 @@ REPOSITORY_NAME = "SC-NC-ANALYSIS"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/sc-nc-analysis"
-LOCK_SHA256 = "66466edc1cd96ba36e948fdfdf3f7e3bebdd6afaef8a782f4c18ad925610d3d0"
+LOCK_SHA256 = "e0bd4ce929d5bf3a6a7d77b23f9cb8ec936cfbc195fed70b0df64dc1c6b7af47"
 MAX_INPUT_BYTES = 1_048_576
 #: The two record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
